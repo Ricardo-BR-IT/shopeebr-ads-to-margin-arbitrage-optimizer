@@ -1,0 +1,28 @@
+{
+  "slug": "shopeebr-ads-to-margin-arbitrage-optimizer",
+  "name": "ShopeeBR Ads-to-Margin Arbitrage Optimizer",
+  "platform": "shopee",
+  "niche": "Shopee Open Platform • Profitability & Performance Marketing",
+  "pitch_summary": "Automates real-time ad spend adjustment by calculating the 'True Net Margin' per SKU after deducting the 14% commission, 6% FSS fee, fixed item tax, and current ad-spend-per-order, preventing negative-margin sales.",
+  "price_display": "R$ 199,90/mês",
+  "actions": [
+    "sync_realtime_ad_spend",
+    "calculate_sku_net_profitability",
+    "trigger_bid_adjustment_webhook"
+  ],
+  "sample_payload": {
+    "sku_id": "BR-KIT-001-X",
+    "sale_price_brl": 150.0,
+    "ad_spend_allocated": 12.5,
+    "cogs_unit_cost": 85.0,
+    "is_fss_enabled": true,
+    "fixed_tax_per_item": 3.0,
+    "target_margin_threshold": 0.15
+  },
+  "scopes": [
+    "seller.order",
+    "seller.product",
+    "seller.ads"
+  ],
+  "payment_url": "https://buy.stripe.com/3cIdRb8g94pY9Sk33R9N00q"
+}
